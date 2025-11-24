@@ -1,0 +1,29 @@
+# Ignore large dataset files
+boston_housing.csv
+boston_housing_5000.csv
+
+# Ignore joblib / model artifacts
+*.joblib
+*.pkl
+*.h5
+
+# Ignore Jupyter checkpoint folders
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Ignore any dataset folder
+data/
+datasets/
+
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore environment files
+env/
+venv/
+*.env
